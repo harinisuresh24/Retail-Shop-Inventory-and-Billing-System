@@ -1,0 +1,37 @@
+
+Invoice No: 1
+Date: 09-12-2026
+Customer: Harini
+Product	Qty	Amount
+Biscuit	3	60.00
+Sugar	1	120.00
+
+Subtotal: 180.00
+Discount: 0.00
+Tax: 9.00
+Total Bill: 189.00
+
+Invoice No: 1
+Date: 09-12-2026
+Customer: Maya
+Product	Qty	Amount
+Sugar	2	240.00
+Eggs	5	10.00
+
+Subtotal: 250.00
+Discount: 0.00
+Tax: 12.50
+Total Bill: 262.50
+
+Invoice No: 1
+Date: 12-12-2026
+Customer: Sarah
+Product	Qty	Amount
+Eggs	3	6.00
+Rice	1	100.00
+Oil	1	170.00
+
+Subtotal: 276.00
+Discount: 0.00
+Tax: 13.80
+Total Bill: 289.80
