@@ -150,7 +150,7 @@ Include screenshots of:
 | Harini Suresh Kumar | Product and inventory management |
 | Maya Manasika | Customer and shopping cart management |
 | Dhayalini | Billing and tax calculation |
-| Varnika Sree | Invoice generation and sales reports |
+| Varnika Shree | Invoice generation and sales reports |
 
 
 ## Future Enhancements
